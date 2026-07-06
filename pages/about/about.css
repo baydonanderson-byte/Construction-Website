@@ -1,0 +1,133 @@
+/* =========================================
+   ABOUT PAGE – PREMIUM WEB STYLE
+========================================= */
+
+.about-page {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
+  color: var(--text-dark, #1a1a1a);
+  line-height: 1.6;
+}
+
+/* HERO SECTION */
+.about-hero {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.about-hero h1 {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 1rem;
+  color: var(--primary-dark, #111);
+}
+
+.about-hero p {
+  font-size: 1.15rem;
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--text-muted, #666);
+}
+
+/* SECTION BLOCKS */
+.about-block {
+  margin-bottom: 3.5rem;
+  padding: 2rem;
+  border-radius: 14px;
+  background: var(--bg-light, #ffffff);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-block:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.07);
+}
+
+.about-block h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+  color: var(--primary-dark, #111);
+}
+
+/* LIST STYLING */
+.about-block ul,
+.about-block ol {
+  padding-left: 1.2rem;
+  margin-top: 0.5rem;
+  color: var(--text-dark, #222);
+}
+
+.about-block li {
+  margin-bottom: 0.6rem;
+  position: relative;
+}
+
+/* OPTIONAL PREMIUM BULLET LOOK */
+.about-block ul li::marker {
+  color: var(--accent, #caa24a);
+}
+
+/* CTA SECTION */
+.about-cta {
+  margin-top: 5rem;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    rgba(10, 10, 10, 0.95),
+    rgba(30, 30, 30, 0.95)
+  );
+
+  color: #fff;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.about-cta h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.about-cta p {
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+}
+
+/* CTA BUTTON (if used) */
+.about-cta .btn {
+  display: inline-block;
+  padding: 0.9rem 1.6rem;
+  border-radius: 8px;
+  background: var(--accent, #caa24a);
+  color: #111;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.about-cta .btn:hover {
+  transform: translateY(-2px);
+  background: #e0b85a;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .about-page {
+    padding: 4rem 1.2rem;
+  }
+
+  .about-block {
+    padding: 1.5rem;
+  }
+
+  .about-cta {
+    padding: 2.2rem 1.5rem;
+  }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Spider Web Premium</title>
+    <meta
+      name="description"
+      content="Spider Web Premium | Modern web design and development"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Spider Web Premium | Modern web design and development"
+    />
+    <meta
+      property="og:description"
+      content="Spider Web Premium creates polished websites that help brands grow online."
+    />
+
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CORE CSS -->
+    <link rel="stylesheet" href="/core/styles/variables.css" />
+    <link rel="stylesheet" href="/core/styles/base.css" />
+    <link rel="stylesheet" href="/core/styles/popups.css" />
+    <link rel="stylesheet" href="/core/styles/core.css" />
+    <link rel="stylesheet" href="/core/styles/components.css" />
+    <link rel="stylesheet" href="/core/styles/layout.css" />
+    <link rel="stylesheet" href="/core/styles/utilities.css" />
+  </head>
+
+  <body>
+    <!-- ==========================
+         DYNAMIC HEADER (loaded by Global.js)
+    ========================== -->
+    <div id="site-header"></div>
+
+    <!-- ==========================
+         MAIN APP ROOT (ROUTER INJECTS HERE)
+    ========================== -->
+    <main id="app">
+      <!-- Fallback (prevents blank screen if JS fails) -->
+      <section class="container">
+        <h2>Loading...</h2>
+        <p>If nothing appears, check your JavaScript or server.</p>
+      </section>
+    </main>
+
+    <!-- ==========================
+         DYNAMIC FOOTER
+    ========================== -->
+    <div id="site-footer"></div>
+
+    <!-- ==========================
+         POPUP (kept global)
+    ========================== -->
+    <div class="popup-overlay" id="popup">
+      <div class="popup">
+        <button class="popup-close" id="popupClose">×</button>
+
+        <h3>Spider Web Premium</h3>
+        <p>Sign in to unlock premium features.</p>
+
+        <a href="/signin" class="popup-btn">Sign in →</a>
+      </div>
+    </div>
+
+    <!-- ==========================
+         CORE SCRIPTS (IMPORTANT ORDER)
+    ========================== -->
+
+    <!-- Theme (optional, non-module) -->
+    <script src="/core/scripts/theme.js"></script>
+
+    <!-- 🚀 MAIN APP ENTRY -->
+    <script type="module">
+      import "/core/scripts/core.js";
+      import "/core/scripts/app.js";
+    </script>
+  </body>
+</html>

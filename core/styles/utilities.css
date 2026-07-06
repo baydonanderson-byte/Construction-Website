@@ -1,0 +1,12 @@
+.text-center {
+  text-align: center;
+}
+.flex {
+  display: flex;
+}
+.hidden {
+  display: none;
+}
+.mt-2 {
+  margin-top: 2rem;
+}
